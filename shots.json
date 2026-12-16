@@ -1,0 +1,6 @@
+[
+  { "name": "1-play.jpg", "query": "?shot=play&level=0" },
+  { "name": "2-seaside.jpg", "query": "?shot=play&level=1" },
+  { "name": "3-forest.jpg", "query": "?shot=play&level=2" },
+  { "name": "4-complete.jpg", "query": "?shot=end&level=0" }
+]
